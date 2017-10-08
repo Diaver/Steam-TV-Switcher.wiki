@@ -1,5 +1,5 @@
 ## Screenshot
-https://lh6.googleusercontent.com/Cj9vgawmpimPDl1eEtx8YKOPU18epUrxKaHbjjQNqF2Y5nuJK8k7QCvX75FD4v9X-zUv9BwEz-yaTgc=w1920-h949
+![](https://lh6.googleusercontent.com/Cj9vgawmpimPDl1eEtx8YKOPU18epUrxKaHbjjQNqF2Y5nuJK8k7QCvX75FD4v9X-zUv9BwEz-yaTgc=w1920-h949)
 
 ## Releases
 October 10 2017: https://drive.google.com/open?id=0B2U-bE1iS_2uNG5ZVjdJTmZCaWs
